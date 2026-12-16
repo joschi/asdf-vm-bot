@@ -275,6 +275,7 @@
 3.5.34
 3.5.35
 3.5.36
+3.5.37
 3.5.4
 3.5.5
 3.5.6
@@ -298,6 +299,7 @@
 3.6.15
 3.6.16
 3.6.17
+3.6.18
 3.6.2
 3.6.3
 3.6.4
@@ -314,6 +316,7 @@
 3.7.2
 3.7.3
 3.7.4
+3.7.5
 3.8.0-alpha.0
 api/v3.5.0
 api/v3.5.0-alpha.0
@@ -352,6 +355,7 @@ api/v3.5.33
 api/v3.5.34
 api/v3.5.35
 api/v3.5.36
+api/v3.5.37
 api/v3.5.4
 api/v3.5.5
 api/v3.5.6
@@ -375,6 +379,7 @@ api/v3.6.14
 api/v3.6.15
 api/v3.6.16
 api/v3.6.17
+api/v3.6.18
 api/v3.6.2
 api/v3.6.3
 api/v3.6.4
@@ -391,6 +396,7 @@ api/v3.7.1
 api/v3.7.2
 api/v3.7.3
 api/v3.7.4
+api/v3.7.5
 api/v3.8.0-alpha.0
 client/pkg/v3.5.0
 client/pkg/v3.5.0-beta.2
@@ -428,6 +434,7 @@ client/pkg/v3.5.33
 client/pkg/v3.5.34
 client/pkg/v3.5.35
 client/pkg/v3.5.36
+client/pkg/v3.5.37
 client/pkg/v3.5.4
 client/pkg/v3.5.5
 client/pkg/v3.5.6
@@ -451,6 +458,7 @@ client/pkg/v3.6.14
 client/pkg/v3.6.15
 client/pkg/v3.6.16
 client/pkg/v3.6.17
+client/pkg/v3.6.18
 client/pkg/v3.6.2
 client/pkg/v3.6.3
 client/pkg/v3.6.4
@@ -467,6 +475,7 @@ client/pkg/v3.7.1
 client/pkg/v3.7.2
 client/pkg/v3.7.3
 client/pkg/v3.7.4
+client/pkg/v3.7.5
 client/pkg/v3.8.0-alpha.0
 client/v2.305.0
 client/v2.305.0-alpha.0
@@ -505,6 +514,7 @@ client/v2.305.33
 client/v2.305.34
 client/v2.305.35
 client/v2.305.36
+client/v2.305.37
 client/v2.305.4
 client/v2.305.5
 client/v2.305.6
@@ -552,6 +562,7 @@ client/v3.5.33
 client/v3.5.34
 client/v3.5.35
 client/v3.5.36
+client/v3.5.37
 client/v3.5.4
 client/v3.5.5
 client/v3.5.6
@@ -575,6 +586,7 @@ client/v3.6.14
 client/v3.6.15
 client/v3.6.16
 client/v3.6.17
+client/v3.6.18
 client/v3.6.2
 client/v3.6.3
 client/v3.6.4
@@ -591,6 +603,7 @@ client/v3.7.1
 client/v3.7.2
 client/v3.7.3
 client/v3.7.4
+client/v3.7.5
 client/v3.8.0-alpha.0
 etcdctl/v3.5.0
 etcdctl/v3.5.0-alpha.0
@@ -629,6 +642,7 @@ etcdctl/v3.5.33
 etcdctl/v3.5.34
 etcdctl/v3.5.35
 etcdctl/v3.5.36
+etcdctl/v3.5.37
 etcdctl/v3.5.4
 etcdctl/v3.5.5
 etcdctl/v3.5.6
@@ -652,6 +666,7 @@ etcdctl/v3.6.14
 etcdctl/v3.6.15
 etcdctl/v3.6.16
 etcdctl/v3.6.17
+etcdctl/v3.6.18
 etcdctl/v3.6.2
 etcdctl/v3.6.3
 etcdctl/v3.6.4
@@ -668,6 +683,7 @@ etcdctl/v3.7.1
 etcdctl/v3.7.2
 etcdctl/v3.7.3
 etcdctl/v3.7.4
+etcdctl/v3.7.5
 etcdctl/v3.8.0-alpha.0
 etcdutl/v3.5.0
 etcdutl/v3.5.0-beta.2
@@ -705,6 +721,7 @@ etcdutl/v3.5.33
 etcdutl/v3.5.34
 etcdutl/v3.5.35
 etcdutl/v3.5.36
+etcdutl/v3.5.37
 etcdutl/v3.5.4
 etcdutl/v3.5.5
 etcdutl/v3.5.6
@@ -728,6 +745,7 @@ etcdutl/v3.6.14
 etcdutl/v3.6.15
 etcdutl/v3.6.16
 etcdutl/v3.6.17
+etcdutl/v3.6.18
 etcdutl/v3.6.2
 etcdutl/v3.6.3
 etcdutl/v3.6.4
@@ -744,6 +762,7 @@ etcdutl/v3.7.1
 etcdutl/v3.7.2
 etcdutl/v3.7.3
 etcdutl/v3.7.4
+etcdutl/v3.7.5
 etcdutl/v3.8.0-alpha.0
 pkg/v3.5.0
 pkg/v3.5.0-alpha.0
@@ -782,6 +801,7 @@ pkg/v3.5.33
 pkg/v3.5.34
 pkg/v3.5.35
 pkg/v3.5.36
+pkg/v3.5.37
 pkg/v3.5.4
 pkg/v3.5.5
 pkg/v3.5.6
@@ -805,6 +825,7 @@ pkg/v3.6.14
 pkg/v3.6.15
 pkg/v3.6.16
 pkg/v3.6.17
+pkg/v3.6.18
 pkg/v3.6.2
 pkg/v3.6.3
 pkg/v3.6.4
@@ -821,6 +842,7 @@ pkg/v3.7.1
 pkg/v3.7.2
 pkg/v3.7.3
 pkg/v3.7.4
+pkg/v3.7.5
 pkg/v3.8.0-alpha.0
 raft/v3.5.0
 raft/v3.5.0-alpha.0
@@ -859,6 +881,7 @@ raft/v3.5.33
 raft/v3.5.34
 raft/v3.5.35
 raft/v3.5.36
+raft/v3.5.37
 raft/v3.5.4
 raft/v3.5.5
 raft/v3.5.6
@@ -903,6 +926,7 @@ server/v3.5.33
 server/v3.5.34
 server/v3.5.35
 server/v3.5.36
+server/v3.5.37
 server/v3.5.4
 server/v3.5.5
 server/v3.5.6
@@ -926,6 +950,7 @@ server/v3.6.14
 server/v3.6.15
 server/v3.6.16
 server/v3.6.17
+server/v3.6.18
 server/v3.6.2
 server/v3.6.3
 server/v3.6.4
@@ -942,6 +967,7 @@ server/v3.7.1
 server/v3.7.2
 server/v3.7.3
 server/v3.7.4
+server/v3.7.5
 server/v3.8.0-alpha.0
 tests/v3.5.0
 tests/v3.5.0-alpha.0
@@ -980,6 +1006,7 @@ tests/v3.5.33
 tests/v3.5.34
 tests/v3.5.35
 tests/v3.5.36
+tests/v3.5.37
 tests/v3.5.4
 tests/v3.5.5
 tests/v3.5.6
@@ -1003,6 +1030,7 @@ tests/v3.6.14
 tests/v3.6.15
 tests/v3.6.16
 tests/v3.6.17
+tests/v3.6.18
 tests/v3.6.2
 tests/v3.6.3
 tests/v3.6.4
@@ -1019,6 +1047,7 @@ tests/v3.7.1
 tests/v3.7.2
 tests/v3.7.3
 tests/v3.7.4
+tests/v3.7.5
 tests/v3.8.0-alpha.0
 v3.2.27
 v3.2.28
