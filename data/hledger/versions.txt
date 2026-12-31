@@ -153,6 +153,7 @@
 2.0.1
 2.0.2
 2.0.3
+2.0.4
 2013_switch_to_git
 beforerelease
 dev
@@ -309,6 +310,7 @@ hledger-2.0
 hledger-2.0.1
 hledger-2.0.2
 hledger-2.0.3
+hledger-2.0.4
 hledger-api-1.0
 hledger-api-1.1
 hledger-api-1.10
@@ -442,6 +444,7 @@ hledger-lib-2.0
 hledger-lib-2.0.1
 hledger-lib-2.0.2
 hledger-lib-2.0.3
+hledger-lib-2.0.4
 hledger-ui-0.27
 hledger-ui-0.27.1
 hledger-ui-0.27.2
@@ -554,6 +557,7 @@ hledger-ui-2.0
 hledger-ui-2.0.1
 hledger-ui-2.0.2
 hledger-ui-2.0.3
+hledger-ui-2.0.4
 hledger-web-0.15.1
 hledger-web-0.15.3
 hledger-web-0.16.2
@@ -686,6 +690,7 @@ hledger-web-2.0
 hledger-web-2.0.1
 hledger-web-2.0.2
 hledger-web-2.0.3
+hledger-web-2.0.4
 hledger{,-vty,-chart}-0_15_1,_hledger-web-0_15_2
 nightly
 preslow
